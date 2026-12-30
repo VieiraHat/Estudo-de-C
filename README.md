@@ -41,7 +41,7 @@ Este repositório reúne **anotações** e **exercícios** feitos nessa jornada.
 .
 ├── README.md
 ├── .gitignore
-└──── notas/
+├─── notas/
     │   ├── fundamentos.md
     │   └── tipos-e-operadores.md
     ├── degrau-01-tipos-e-entrada/
