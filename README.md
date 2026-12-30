@@ -10,9 +10,9 @@
 
 ## 🧭 Sobre este repositório
 
-Aqui registro minha evolução estudando **C do zero**, um degrau de cada vez. Gosto de entender **como as coisas funcionam por baixo**, então o foco é construir uma base sólida antes de partir para projetos maiores.
+Aqui registro minha evolução estudando **C do zero**. O foco é **construir uma base sólida** antes de partir para projetos maiores.
 
-Estudo pelo curso **"Linguagem C: o curso definitivo"** (canal fromcaio) e sigo uma escada de 14 degraus: só avanço quando consigo explicar o conteúdo sem olhar, prever a saída dos programas e resolver exercícios novos sem consultar.
+Nos meus estudos sigo uma escada de 14 degraus: só avanço quando consigo explicar o conteúdo sem olhar, prever a saída dos programas e resolver exercícios novos sem consultar.
 
 Este repositório reúne **anotações** e **exercícios** feitos nessa jornada. Projetos mais complexos vão ganhar repositórios próprios.
 
