@@ -62,7 +62,7 @@ Este repositório reúne **anotações** e **exercícios** feitos nessa jornada.
 | --- | --- | --- |
 | **ola-mundo.c** | Estrutura básica, `printf` e soma de inteiros | [Ver código](degrau-01-tipos-e-entrada/ola-mundo.c) |
 | **teste-variaveis.c** | Variáveis, `int`, `float` e string em `char[]` | [Ver código](degrau-01-tipos-e-entrada/teste-variaveis.c) |
-| **tipos-de-variaveis.c** | Tipos inteiros e reais, `unsigned`, `const` e `sizeof` | [Ver código](C/degrau-01-tipos-e-entrada/tipos-de-variaveis.c) |
+| **tipos-de-variaveis.c** | Tipos inteiros e reais, `unsigned`, `const` e `sizeof` | [Ver código](degrau-01-tipos-e-entrada/tipos-de-variaveis.c) |
 | **conversao-tipo.c** | Cast explícito e truncamento | [Ver código](degrau-01-tipos-e-entrada/conversao-tipo.c) |
 | **operacoes.c** | Soma, diferença, produto, divisão inteira, resto e divisão real | [Ver código](degrau-01-tipos-e-entrada/operacoes.c) |
 | **calculadora.c** | `if`/`else if`, operador escolhido e tratamento de divisão por zero | [Ver código](degrau-02-controle/calculadora.c) |
@@ -79,7 +79,7 @@ Este repositório reúne **anotações** e **exercícios** feitos nessa jornada.
 Cada arquivo `.c` é um programa independente (cada um tem sua própria `main`). A partir da raiz do repositório:
 
 ```bash
-cd C
+
 mkdir -p build
 gcc -std=c11 -Wall -Wextra -Wpedantic -g degrau-02-controle/calculadora.c -o build/calculadora
 ./build/calculadora
