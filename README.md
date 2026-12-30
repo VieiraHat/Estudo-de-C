@@ -41,8 +41,7 @@ Este repositório reúne **anotações** e **exercícios** feitos nessa jornada.
 .
 ├── README.md
 ├── .gitignore
-└── C/
-    ├── notas/
+└──── notas/
     │   ├── fundamentos.md
     │   └── tipos-e-operadores.md
     ├── degrau-01-tipos-e-entrada/
@@ -61,19 +60,19 @@ Este repositório reúne **anotações** e **exercícios** feitos nessa jornada.
 
 | Programa | O que pratiquei | Código |
 | --- | --- | --- |
-| **ola-mundo.c** | Estrutura básica, `printf` e soma de inteiros | [Ver código](C/degrau-01-tipos-e-entrada/ola-mundo.c) |
-| **teste-variaveis.c** | Variáveis, `int`, `float` e string em `char[]` | [Ver código](C/degrau-01-tipos-e-entrada/teste-variaveis.c) |
+| **ola-mundo.c** | Estrutura básica, `printf` e soma de inteiros | [Ver código](degrau-01-tipos-e-entrada/ola-mundo.c) |
+| **teste-variaveis.c** | Variáveis, `int`, `float` e string em `char[]` | [Ver código](degrau-01-tipos-e-entrada/teste-variaveis.c) |
 | **tipos-de-variaveis.c** | Tipos inteiros e reais, `unsigned`, `const` e `sizeof` | [Ver código](C/degrau-01-tipos-e-entrada/tipos-de-variaveis.c) |
-| **conversao-tipo.c** | Cast explícito e truncamento | [Ver código](C/degrau-01-tipos-e-entrada/conversao-tipo.c) |
-| **operacoes.c** | Soma, diferença, produto, divisão inteira, resto e divisão real | [Ver código](C/degrau-01-tipos-e-entrada/operacoes.c) |
-| **calculadora.c** | `if`/`else if`, operador escolhido e tratamento de divisão por zero | [Ver código](C/degrau-02-controle/calculadora.c) |
-| **nota-estagio.c** | Faixas de notas com `if`/`else if`/`else` e validação de entrada | [Ver código](C/degrau-02-controle/nota-estagio.c) |
-| **conversor-tempo.c** | `/` e `%`, validação de entrada e códigos de retorno | [Ver código](C/degrau-02-controle/conversor-tempo.c) |
+| **conversao-tipo.c** | Cast explícito e truncamento | [Ver código](degrau-01-tipos-e-entrada/conversao-tipo.c) |
+| **operacoes.c** | Soma, diferença, produto, divisão inteira, resto e divisão real | [Ver código](degrau-01-tipos-e-entrada/operacoes.c) |
+| **calculadora.c** | `if`/`else if`, operador escolhido e tratamento de divisão por zero | [Ver código](degrau-02-controle/calculadora.c) |
+| **nota-estagio.c** | Faixas de notas com `if`/`else if`/`else` e validação de entrada | [Ver código](degrau-02-controle/nota-estagio.c) |
+| **conversor-tempo.c** | `/` e `%`, validação de entrada e códigos de retorno | [Ver código](degrau-02-controle/conversor-tempo.c) |
 
 ## 📝 Anotações
 
-- [**fundamentos.md**](C/notas/fundamentos.md) — variáveis, memória, tipos e `signed`/`unsigned`.
-- [**tipos-e-operadores.md**](C/notas/tipos-e-operadores.md) — endereços, `scanf`, operadores aritméticos, relacionais, lógicos e ternário.
+- [**fundamentos.md**](notas/fundamentos.md) — variáveis, memória, tipos e `signed`/`unsigned`.
+- [**tipos-e-operadores.md**](notas/tipos-e-operadores.md) — endereços, `scanf`, operadores aritméticos, relacionais, lógicos e ternário.
 
 ## ⚙️ Como compilar e rodar
 
